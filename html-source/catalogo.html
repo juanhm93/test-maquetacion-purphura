@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de diseño de marca | Estudio Pürphura</title>
+  <meta name="description" content="Explora el catálogo de diseño de marca de Pürphura: branding, social media, web y asesorías creativas. Inspírate y agenda tu proyecto con el estudio.">
+  <link rel="canonical" href="https://purphura.com/catalogo">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_VE">
+  <meta property="og:title" content="Catálogo de diseño de marca | Pürphura">
+  <meta property="og:description" content="Piezas y líneas de trabajo del estudio creativo Pürphura para marcas con propósito.">
+  <meta property="og:url" content="https://purphura.com/catalogo">
+  <meta property="og:image" content="https://purphura.com/assets/service-branding.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Catálogo de diseño de marca | Pürphura">
+  <meta name="twitter:description" content="Piezas y líneas de trabajo del estudio creativo Pürphura.">
+  <meta name="twitter:image" content="https://purphura.com/assets/service-branding.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://purphura.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Catálogo", "item": "https://purphura.com/catalogo"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Catálogo | Pürphura",
+    "url": "https://purphura.com/catalogo",
+    "description": "Catálogo visual de líneas de trabajo del estudio creativo Pürphura.",
+    "isPartOf": {"@type": "WebSite", "name": "Pürphura", "url": "https://purphura.com/"}
+  }
+  </script>
+</head>
+<body class="page-catalog">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="nav-bar nav-bar--pill" id="site-nav" aria-label="Principal">
+      <ul class="nav-list">
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="services.html">Servicios</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+      <a class="nav-brand" href="home.html">Pürphura</a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-menu-toggle>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <!-- CATALOGO -->
+    <header class="catalog-hero">
+      <h1>CATÁLOGO</h1>
+      <p>
+        Selección visual de nuestras líneas creativas para marcas con propósito.
+        Descubre branding, social media, web y asesorías — y <a href="contact.html">trabajemos juntos</a>.
+      </p>
+    </header>
+
+    <ul class="catalog-grid">
+      <li>
+        <figure class="catalog-item">
+          <img src="assets/service-branding.png" alt="Proyecto de branding con mockups de identidad gráfica" width="400" height="422" loading="lazy">
+          <figcaption>BRANDING</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="catalog-item">
+          <img src="assets/service-social.png" alt="Pieza de catálogo de social media en dispositivo móvil" width="400" height="422" loading="lazy">
+          <figcaption>SOCIAL MEDIA</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="catalog-item">
+          <img src="assets/service-web.png" alt="Diseño web del catálogo mostrado en pantalla" width="400" height="420" loading="lazy">
+          <figcaption>PÁGINA WEB</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="catalog-item">
+          <img src="assets/service-asesorias.png" alt="Sesión creativa incluida en el catálogo de asesorías" width="396" height="418" loading="lazy">
+          <figcaption>ASESORÍAS</figcaption>
+        </figure>
+      </li>
+    </ul>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer-bar">
+    <div class="site-footer-bar__inner">
+      <div class="footer-brand">
+        <strong>Pürphura</strong>
+        <span>estudio creativo</span>
+      </div>
+      <a class="footer-social" href="services.html">Ver todos los servicios</a>
+      <p style="margin:0"><a href="contact.html">Trabajemos juntos</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var nav = document.getElementById('site-nav');
+      var btn = document.querySelector('[data-menu-toggle]');
+      if (!nav || !btn) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
+</body>
+</html>
