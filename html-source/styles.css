@@ -159,6 +159,14 @@ textarea {
   min-width: 9rem;
 }
 
+.nav-bar--home .search-field {
+  background: transparent;
+}
+
+.nav-bar--home .search-field input {
+  color: var(--white);
+}
+
 .search-field input {
   border: 0;
   background: transparent;
